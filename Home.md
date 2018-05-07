@@ -2,7 +2,7 @@ Welcome to the IS-B-projekt wiki!
 
 
 1)
-Vår e-tjänst sammanför verksamma massörer med potentiella kunder runtom i Sverige som vill boka in massage vid en aktuell tidpunkt. Vår kundkrets består av både indirekta och direkta kunder som användare av systemet. De direkta kunderna (massörerna) ansluter sig till vår tjänst och blir sökbara enligt de kriterier som deras potentiella (och direkta) kunder fyller i (tid och plats). En förutsättning för att använda sig av systemet är att skapa en profil. 
+Vår e-tjänst sammanför verksamma massörer med potentiella kunder runtom i Sverige som vill boka in massage vid en aktuell tidpunkt. Vår kundkrets består av beställare (kunder som vill ha massage) och utförare (massörer)som användare av systemet. De direkta kunderna (massörerna) ansluter sig till vår tjänst och blir sökbara enligt de kriterier som deras potentiella (och direkta) kunder fyller i (tid och plats). En förutsättning för att använda sig av systemet är att skapa en profil. 
 
 Söktjänsten baseras på postnummer eller ort (?) och de matchningar som dyker upp ska vara relevanta enligt den information som fyllts i Detta innebär att massörer som dyker upp som lediga vid aktuell tidpunkt ska kunna ta emot besök för de som vill boka en tid. 
  
