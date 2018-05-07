@@ -38,4 +38,4 @@ Kommunikationen mellan dessa två parter sker via webbsidan. Information om hur 
 
 
 
-5. Ett av flera incitament till att ansluta sig till vår tjänst och använda vårt system är möjligheten att få billigare administrationshantering som t.ex digital journalhantering. Vi tar enbart en engångskostnad per kund och tillfälle och är inte bindande. Eftersom detta annars kan bli kostsamt för bl.a småföretagare med dyra och långa prenumerationstider blir det både lönsamt och enklare för dem än övriga lösningar som finns i dagsläget.
+5. Ett av flera incitament till att ansluta sig till vår tjänst och använda e-tjänsten är möjligheten att få billigare administrationshantering som t.ex digital journalhantering. Vi tar enbart en engångskostnad per kund och tillfälle och är inte bindande. Eftersom detta annars kan bli kostsamt för bl.a småföretagare med dyra och långa prenumerationstider blir det både lönsamt och enklare för dem än övriga lösningar som finns i dagsläget.
