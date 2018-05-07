@@ -6,7 +6,7 @@ Vår e-tjänst sammanför verksamma massörer med potentiella kunder runtom i Sv
 
 Söktjänsten baseras på postnummer eller ort och de matchningar som dyker upp ska vara relevanta enligt den information som fyllts i Detta innebär att massörer som dyker upp som lediga vid aktuell tidpunkt ska kunna ta emot besök för de som vill boka en tid. 
  
-Tanken med konceptet är framförallt att öka tillgängligheten vid behov för de som önskar flexibla möjligheter till massage. Men också för att hjälpa småföretagare inom massagebranschen att öka sin kundkrets och få nya potentiella kunder. Inte minst via möjligheten att ta emot fler ”drop-in kunder” (som vi tror kan öka med vår tjänst). Ett av flera incitament till att ansluta sig till tjänsten och använda vårt system är möjligheten att få billigare administrationshantering som t.ex digital journalhantering. Vi tar enbart en engångskostnad per kund och tillfälle och är inte bindande. Eftersom detta annars kan bli kostsamt för bl.a småföretagare med dyra och långa prenumerationstider blir det både lönsamt och enklare för dem än övriga lösningar som finns i dagsläget.
+Tanken med konceptet är framförallt att öka tillgängligheten vid behov för de som önskar flexibla möjligheter till massage. Men också för att hjälpa småföretagare inom massagebranschen att öka sin kundkrets och få nya potentiella kunder. Inte minst via möjligheten att ta emot fler ”drop-in kunder” (som vi tror kan öka med vår tjänst). 
 
 Det finns idag en liknande tjänst på bokadirekt.se, men de sammanför yrkesverksamma inom flera olika kategorier och en väsentlig skillnad från det vi vill skapa är att vår tjänst är mer nischad just mot massörer (måste utveckla). Vi tror att möjligheten att gå vidare och lansera tjänsten är möjlig med god skalbarhet inom närliggande områden.
 
@@ -34,3 +34,8 @@ Leverantören av e-tjänsten (grupp 10) och företagen som använder denna ingå
 Relationen mellan leverantören av e-tjänsten (grupp 10) och besökare till sidan
 Kommunikationen mellan dessa två parter sker via webbsidan. Information om hur e-tjänsten fungerar, hur personuppgifter behandlas samt kontaktuppgifter till leverantören tillhandahålls på denna. Leverantören åtar sig att möjliggöra sökning på webbsidan, att kundens bokning och betalning genomförs korrekt samt att behandling av personuppgifter följer GDPR. Besökaren åtar sig ingenting gentemot leverantören. Besökaren till webbsidan förväntar sig att kunna söka efter de tjänster denne är intresserad av på webbsidan, att kunna genomföra en bokning, att användning är kostnadsfri samt att personuppgifter vid bokningar behandlas enligt GDPR. 
 
+4.
+
+
+
+5. Ett av flera incitament till att ansluta sig till vår tjänst och använda vårt system är möjligheten att få billigare administrationshantering som t.ex digital journalhantering. Vi tar enbart en engångskostnad per kund och tillfälle och är inte bindande. Eftersom detta annars kan bli kostsamt för bl.a småföretagare med dyra och långa prenumerationstider blir det både lönsamt och enklare för dem än övriga lösningar som finns i dagsläget.
