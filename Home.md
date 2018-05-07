@@ -34,7 +34,13 @@ Leverantören av e-tjänsten (grupp 10) och företagen som använder denna ingå
 Relationen mellan leverantören av e-tjänsten (grupp 10) och besökare till sidan
 Kommunikationen mellan dessa två parter sker via webbsidan. Information om hur e-tjänsten fungerar, hur personuppgifter behandlas samt kontaktuppgifter till leverantören tillhandahålls på denna. Leverantören åtar sig att möjliggöra sökning på webbsidan, att kundens bokning och betalning genomförs korrekt samt att behandling av personuppgifter följer GDPR. Besökaren åtar sig ingenting gentemot leverantören. Besökaren till webbsidan förväntar sig att kunna söka efter de tjänster denne är intresserad av på webbsidan, att kunna genomföra en bokning, att användning är kostnadsfri samt att personuppgifter vid bokningar behandlas enligt GDPR. 
 
-4.
+4. Lagar, regler och normer
+XXXX ansvarar för att bedriva hemsidan i enlighet med Lag (2002:562) om elektronisk handel och andra informationssamhälletstjänster samt Lag (2005:59) om distansavtal och avtal utanför affärslokaler.
+
+Beställaren ger samtycke till att XXXX behandlar personuppgifter som ges av beställaren i samband med skapandet av ett konto. Dessa personuppgifter är personnummer, namn, adress, telefonnummer samt mailadress. Samtliga personuppgifter behandlas i syfte att XXXX ska kunna bistå användaren av de tjänster man erbjudit i avtalet såsom beställning av hembesök från massör eller boka tid. Behandling av personuppgifter innebär, insamling, lagring ändring samt användning av personuppgifterna.
+
+Personuppgifterna måste behandlas enligt den nya dataskyddsförordningen GDPR. Detta för att säkerställa att användarnas personuppgifter behandlas på ett korrekt sätt som inte innebär att de kränker deras integritet. 
+
 
 
 
