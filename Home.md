@@ -8,7 +8,7 @@ Söktjänsten baseras på postnummer eller ort och de matchningar som dyker upp 
  
 Tanken med konceptet är framförallt att öka tillgängligheten vid behov för de som önskar flexibla möjligheter till massage. Men också för att hjälpa småföretagare inom massagebranschen att öka sin kundkrets och få nya potentiella kunder. Inte minst via möjligheten att ta emot fler ”drop-in kunder” (som vi tror kan öka med vår tjänst). 
 
-Det finns idag en liknande tjänst på bokadirekt.se, men de sammanför yrkesverksamma inom flera olika kategorier och en väsentlig skillnad från det vi vill skapa är att vår tjänst är mer nischad just mot massörer som arbetar mobilt. Vi tror att möjligheten att gå vidare och lansera tjänsten är möjlig med god skalbarhet inom närliggande områden.
+Det finns idag en liknande tjänst på bokadirekt.se, men de sammanför yrkesverksamma inom flera olika kategorier och en väsentlig skillnad från det vi vill skapa är att vår tjänst är mer nischad just mot massörer som också arbetar mobilt. Vi tror att möjligheten att gå vidare och lansera tjänsten är möjlig med god skalbarhet inom närliggande områden.
 
 2. E-tjänstekoncept MassageTid
 Vi som tjänsteleverantör är tjänsteförmedlare mellan företagskunder och beställare av massagetjänster. Tjänsteleverantören tillhandahåller möjligheten för till fler kunder för massörerna samt möjligheten att lättare finna en bra massör för beställare av massagetjänst.
