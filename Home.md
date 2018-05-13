@@ -35,13 +35,17 @@ Relationen mellan leverantören av e-tjänsten (grupp 10) och besökare till sid
 Kommunikationen mellan dessa två parter sker via webbsidan. Information om hur e-tjänsten fungerar, hur personuppgifter behandlas samt kontaktuppgifter till leverantören tillhandahålls på denna. Leverantören åtar sig att möjliggöra sökning på webbsidan, att kundens bokning och betalning genomförs korrekt samt att behandling av personuppgifter följer GDPR. Besökaren åtar sig ingenting gentemot leverantören. Besökaren till webbsidan förväntar sig att kunna söka efter de tjänster denne är intresserad av på webbsidan, att kunna genomföra en bokning, att användning är kostnadsfri samt att personuppgifter vid bokningar behandlas enligt GDPR. 
 
 4. Lagar, regler och normer
-XXXX ansvarar för att bedriva hemsidan i enlighet med Lag (2002:562) om elektronisk handel och andra informationssamhälletstjänster samt Lag (2005:59) om distansavtal och avtal utanför affärslokaler.
+XXXX ansvarar för att bedriva hemsidan i enlighet med Lag (2002:562) om elektronisk handel och andra informationssamhälletstjänster samt Lag (2005:59) om distansavtal och avtal utanför affärslokaler. Dessa lagar finns till för att skydda användaren. Lagarna ställer krav på vilken information som måste lämnas ut till beställare, bland annat namn, adress och emailadress, även priset på tjänsten som beställs ska framgå tydligt. Det finns även en ångerrätt på fjorton dagar då avtalet slutits utanför affärslokal, priset måste dock överstiga 400 kronor.
 
 Beställaren ger samtycke till att XXXX behandlar personuppgifter som ges av beställaren i samband med skapandet av ett konto. Dessa personuppgifter är personnummer, namn, adress, telefonnummer samt mailadress. Samtliga personuppgifter behandlas i syfte att XXXX ska kunna bistå användaren av de tjänster man erbjudit i avtalet såsom beställning av hembesök från massör eller boka tid. Behandling av personuppgifter innebär, insamling, lagring ändring samt användning av personuppgifterna.
 
-Personuppgifterna måste behandlas enligt den nya dataskyddsförordningen GDPR. Detta för att säkerställa att användarnas personuppgifter behandlas på ett korrekt sätt som inte innebär att de kränker deras integritet. 
+Personuppgifterna måste behandlas enligt den nya dataskyddsförordningen GDPR. Detta för att säkerställa att användarnas personuppgifter behandlas på ett korrekt sätt som inte innebär att de kränker deras integritet.
 
+Användare ska inte medvetet misskreditera XXXX
 
+Användare ska hålla god ton och inte gå till personangrepp, använda ett ovårdat språk eller misskreditera yrkesutövare eller andra användare. 
+
+Användare ska endast registrera ett konto per användare. Detta för att inte belasta XXXX med överflödig trafik samt begränsa möjligheterna för att manipulera betygssystemet.
 
 
 5. Ett av flera incitament till att ansluta sig till vår tjänst och använda e-tjänsten är möjligheten att få billigare administrationshantering som t.ex digital journalhantering. Vi tar enbart en engångskostnad per kund och tillfälle och är inte bindande. Eftersom detta annars kan bli kostsamt för bl.a småföretagare med dyra och långa prenumerationstider blir det både lönsamt och enklare för dem än övriga lösningar som finns i dagsläget.
